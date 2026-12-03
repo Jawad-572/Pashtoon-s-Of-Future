@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پختونز آف فیوچر — آن لائن بزنس سیکھیں</title>
+<meta name="description" content="شاپیفائی، ایمازون، ای بے، علی بابا کے ساتھ فیس بک، ٹک ٹاک اور یوٹیوب کی آٹومیشن اور مونیٹائزیشن سیکھیں۔">
+<meta property="og:type" content="website">
+<meta property="og:title" content="پختونز آف فیوچر — نوکر نہیں، مالک بنیں">
+<meta property="og:description" content="شاپیفائی، ایمازون، فیس بک، ٹک ٹاک اور یوٹیوب۔">
+<meta property="og:image" content="https://pashtoons-of-future.vercel.app/icon-512.png">
+<meta property="og:url" content="https://pashtoons-of-future.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="پختونز آف فیوچر">
+<meta name="twitter:description" content="شاپیفائی، ایمازون، فیس بک، ٹک ٹاک اور یوٹیوب۔">
+<meta name="twitter:image" content="https://pashtoons-of-future.vercel.app/icon-512.png">
+<meta name="theme-color" content="#FF5A1F">
+<link rel="canonical" href="https://pashtoonsoffuture.com/">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F5F7FC;--white:#FFFFFF;--ink:#0E1330;--ink-2:#1A2158;--muted:#5B6385;--line:#DDE2F0;
+    --orange:#FF5A1F;--orange-lo:#E04A10;--sun:#FFC93C;--mint:#14B87A;--mint-bg:#E3F7EE;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Nastaliq Urdu','Segoe UI',Tahoma,sans-serif;font-size:13.5px;line-height:2;overflow-x:hidden;}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px;}
+  .num{font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-weight:800;line-height:1.1;}
+  .ic{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:middle;}
+  a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px;}
+
+  .batch-note{background:var(--ink);color:#fff;font-weight:700;font-size:clamp(13px,3.8vw,15px);line-height:1.9;padding:7px 0;overflow:hidden;direction:ltr;white-space:nowrap;}
+  .marquee{display:flex;width:max-content;animation:scrollx 22s linear infinite;}
+  .batch-note:hover .marquee{animation-play-state:paused;}
+  .m-group{display:flex;align-items:center;flex-shrink:0;}
+  .m-item{display:inline-flex;align-items:center;gap:10px;padding:0 22px;direction:rtl;}
+  .m-item::after{content:"•";color:var(--sun);margin-inline-start:22px;}
+  .m-date{color:var(--sun);}
+  @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .batch-note .seats{background:var(--orange);color:#fff;border-radius:999px;padding:0 14px;}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-family:inherit;font-weight:700;border-radius:12px;line-height:1.9;cursor:pointer;border:0;transition:transform .2s ease;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-main{background:linear-gradient(135deg,#FF7A3D,var(--orange));color:#fff;box-shadow:0 10px 24px rgba(255,90,31,.35);}
+  .btn-line{background:var(--white);color:var(--ink);border:1.5px solid var(--ink);}
+  .btn-sm{padding:3px 16px;font-size:12.5px;}
+  .btn-lg{padding:9px 28px;font-size:15px;}
+
+  .top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:7px;padding-bottom:7px;}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14.5px;}
+  .brand-mark{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--orange);color:#fff;}
+  .brand-mark .ic{width:21px;height:21px;}
+
+  .hero{position:relative;overflow:hidden;padding:clamp(28px,6vw,56px) 0 clamp(34px,7vw,60px);background:radial-gradient(ellipse 60% 70% at 22% 40%,rgba(255,201,60,.35),transparent 70%),radial-gradient(circle at 92% 8%,rgba(20,184,122,.14),transparent 40%),var(--bg);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;}
+  .hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 30px rgba(14,19,48,.25));}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--sun);font-weight:700;font-size:12px;border-radius:999px;padding:0 14px;margin-bottom:10px;}
+  h1{font-size:clamp(30px,8vw,52px);line-height:1.6;font-weight:700;margin-bottom:6px;}
+  h1 span{display:inline-block;color:var(--orange);}
+  .sub{color:var(--muted);font-size:clamp(13px,3.6vw,15px);margin-bottom:16px;max-width:440px;}
+  .price-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}
+  .price-chip{background:var(--white);border:1.5px solid var(--line);border-radius:14px;padding:2px 16px;display:inline-flex;align-items:baseline;gap:8px;font-size:12.5px;color:var(--muted);}
+  .price-chip .num{font-size:26px;color:var(--ink);}
+  .price-chip.big{border-color:var(--orange);background:#FFF1EA;}
+  .price-chip.big .num{color:var(--orange);font-size:30px;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px;}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center;}.sub{margin-inline:auto;}.price-row,.hero-cta{justify-content:center;}.hero-art{max-width:340px;margin:0 auto;}}
+  .fl{animation:floaty 5.5s ease-in-out infinite;}.fl-b{animation-duration:6.5s;animation-delay:-2s;}.fl-c{animation-duration:4.6s;animation-delay:-3.2s;}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+  .band{background:var(--white);border-block:1px solid var(--line);}
+  .band .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding-top:12px;padding-bottom:12px;}
+  .pill{display:inline-flex;align-items:center;gap:7px;padding:0 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:12px;font-weight:700;}
+  .pill .ic{color:var(--orange);}
+
+  section{padding:clamp(34px,7vw,56px) 0;}
+  h2{text-align:center;font-size:clamp(19px,5vw,26px);line-height:1.8;font-weight:700;margin-bottom:20px;}
+  h2 em{font-style:normal;color:var(--orange);}
+
+  .biz-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  @media(max-width:700px){.biz-grid{grid-template-columns:1fr 1fr;}}
+  .biz{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 10px;text-align:center;}
+  .biz-ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin:0 auto 2px;background:var(--sun);color:var(--ink);}
+  .biz-ic .ic{width:25px;height:25px;}
+  .biz h3{font-size:13.5px;line-height:1.9;}
+
+  .plat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  @media(max-width:860px){.plat-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto;}}
+  .plat{background:var(--ink);color:#fff;border-radius:20px;padding:18px 16px;position:relative;overflow:hidden;}
+  .plat::after{content:"$";position:absolute;bottom:-26px;inset-inline-start:6px;font:800 120px/1 'Plus Jakarta Sans',Arial,sans-serif;color:rgba(255,201,60,.08);pointer-events:none;}
+  .plat-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .plat-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--sun);color:var(--ink);}
+  .plat-icon .ic{width:25px;height:25px;}
+  .plat h3{font-size:18px;line-height:1.8;}
+  .row{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.07);border-radius:12px;padding:5px 12px;margin-top:8px;position:relative;z-index:1;}
+  .row-ic{margin-top:.55em;}
+  .row.auto .row-ic{color:var(--mint);}.row.money .row-ic{color:var(--sun);}
+  .row b{display:block;font-size:12.5px;}
+  .row.auto b{color:var(--mint);}.row.money b{color:var(--sun);}
+  .row span span,.row div>span{display:block;font-size:12px;color:#C9CFEA;line-height:1.9;}
+
+  .skills{background:var(--white);border-block:1px solid var(--line);}
+  .sk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+  @media(max-width:900px){.sk-grid{grid-template-columns:repeat(3,1fr);}}
+  @media(max-width:560px){.sk-grid{grid-template-columns:1fr 1fr;}}
+  .sk{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 8px 8px;text-align:center;}
+  .sk-ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;margin:0 auto;background:var(--mint-bg);color:var(--mint);}
+  .sk h3{font-size:12.5px;line-height:1.9;font-weight:600;}
+  .sk.new{background:#FFF1EA;border-color:var(--orange);}
+  .sk.new .sk-ic{background:var(--orange);color:#fff;}
+  .badge-new{position:absolute;top:6px;inset-inline-end:6px;background:var(--orange);color:#fff;font-size:11px;font-weight:700;padding:0 9px;border-radius:999px;line-height:1.8;}
+
+  .quote{text-align:center;padding:clamp(28px,6vw,44px) 0;}
+  .quote p{font-size:clamp(16px,4.4vw,21px);font-weight:700;line-height:2;max-width:560px;margin:0 auto;}
+  .quote .qm{font:800 54px/.7 'Plus Jakarta Sans',Arial,sans-serif;color:var(--orange);}
+
+  .mentor{background:var(--ink);color:#fff;}
+  .mentor h2{color:#fff;}
+  .mentor-card{max-width:560px;margin:0 auto;text-align:center;background:var(--ink-2);border:1.5px solid var(--sun);border-radius:22px;padding:22px 20px;}
+  .mentor-card .biz-ic{width:54px;height:54px;}
+  .mentor-price{display:inline-flex;align-items:baseline;gap:8px;margin:2px 0 8px;}
+  .mentor-price .num{font-size:44px;color:var(--sun);}
+  .mentor-price span{color:#C9CFEA;font-size:12px;}
+  .mentor-card ul{list-style:none;text-align:start;max-width:420px;margin:0 auto 16px;}
+  .mentor-card li{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin-bottom:4px;}
+  .mentor-card li .ic{color:var(--sun);margin-top:.5em;}
+  .mentor-note{display:inline-block;color:var(--sun);font-size:12px;font-weight:700;margin-bottom:8px;}
+
+  .inc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:760px;margin:0 auto;}
+  @media(max-width:600px){.inc-grid{grid-template-columns:1fr;}}
+  .inc-grid ul{list-style:none;display:contents;}
+  .inc-grid li{display:flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:3px 14px;font-size:13px;}
+  .tick{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--mint-bg);color:var(--mint);}
+  .tick .ic{width:15px;height:15px;stroke-width:2.8;}
+  .inc-grid li.hl{border-color:var(--orange);background:#FFF1EA;font-weight:700;}
+  .inc-grid li.hl .tick{background:var(--orange);color:#fff;}
+  .access{display:flex;gap:10px;align-items:center;justify-content:center;margin:14px auto 0;font-size:13px;font-weight:700;}
+  .access .ic{color:var(--orange);}
+
+  .ben-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  @media(max-width:700px){.ben-grid{grid-template-columns:1fr;max-width:380px;margin:0 auto;}}
+  .ben{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:center;}
+  .ben h3{font-size:14px;line-height:1.9;}
+  .ben p{font-size:12px;color:var(--muted);line-height:1.9;}
+
+  .help{text-align:center;}
+  .help-box{max-width:520px;margin:0 auto;background:var(--white);border:1.5px dashed var(--orange);border-radius:18px;padding:16px 18px;}
+  .help-box h3{font-size:15px;line-height:1.9;margin-bottom:6px;}
+
+  .help-mail{margin-top:4px;font-size:13px;font-weight:700;}
+  .help-mail a{color:var(--orange-lo);text-decoration:none;}
+  .help-mail a:hover{text-decoration:underline;}
+
+  .payment{background:linear-gradient(180deg,var(--bg),#FFE9D6);}
+  .pay-card{max-width:440px;margin:0 auto;background:var(--white);border-radius:24px;padding:20px 20px 18px;text-align:center;box-shadow:0 0 0 2px var(--ink),0 22px 50px rgba(14,19,48,.18);}
+  .seat-line{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;border-radius:999px;padding:0 16px;font-size:12.5px;font-weight:700;margin-bottom:12px;}
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;}
+  .plan{border:1.5px solid var(--line);border-radius:14px;padding:6px 6px;background:var(--bg);}
+  .plan.lifetime{background:var(--ink);border-color:var(--ink);color:#fff;}
+  .plan-name{font-size:12px;color:var(--muted);line-height:1.9;}
+  .plan.lifetime .plan-name{color:#C9CFEA;}
+  .plan-price .num{font-size:30px;}
+  .plan.lifetime .plan-price .num{color:var(--sun);}
+  .plan-note{font-size:12px;line-height:1.9;}
+  .pay-card img{width:100%;max-width:240px;border-radius:12px;margin:0 auto 12px;display:block;border:2px solid var(--ink);}
+  .pay-steps{text-align:start;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);}
+  .pay-steps h4{font-size:13.5px;margin-bottom:4px;}
+  .pay-steps ol{padding-inline-start:20px;color:var(--muted);font-size:12.5px;}
+  .pay-steps li{margin-bottom:2px;}.pay-steps li strong{color:var(--ink);}
+  .pay-divider{display:flex;align-items:center;color:var(--muted);font-size:12px;margin:12px 0;}
+  .pay-divider::before,.pay-divider::after{content:"";flex:1;border-top:1px solid var(--line);}
+  .pay-divider span{padding:0 12px;}
+  .ep-alt-label{color:var(--muted);font-size:12px;margin-bottom:6px;}
+  .ep-box{background:var(--ink);border-radius:14px;padding:10px 14px;margin-bottom:12px;}
+  .ep-label{color:#C9CFEA;font-size:12px;}
+  .ep-number{color:var(--sun);font-size:24px;font-weight:700;letter-spacing:1px;}
+  .ep-name{color:#fff;font-size:15px;font-weight:700;}
+  .pay-confirm{font-size:12px;color:var(--muted);background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:4px 12px;text-align:start;}
+
+  footer{text-align:center;padding:22px 20px 26px;color:var(--muted);font-size:12px;background:var(--white);border-top:1px solid var(--line);}
+  footer a{color:var(--muted);font-size:11.5px;}
+
+  .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;justify-content:space-between;gap:10px;padding:7px 14px calc(7px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1.5px solid var(--orange);transition:transform .3s ease;}
+  .sticky-cta.hide{transform:translateY(110%);}
+  .sticky-cta .s-price{font-size:12.5px;font-weight:700;line-height:1.7;}
+  .sticky-cta .s-price .num{font-size:20px;color:var(--orange);}
+  @media(max-width:700px){.sticky-cta{display:flex;}body{padding-bottom:58px;}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.fl,.marquee{animation:none;}.batch-note{overflow-x:auto;}.btn{transition:none;}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M15.2 9.3C14.8 8.2 13.6 7.5 12 7.5C10.2 7.5 8.9 8.4 8.9 9.8C8.9 12.9 15.1 11.3 15.1 14.4C15.1 15.8 13.8 16.7 12 16.7C10.4 16.7 9.1 16 8.8 14.7"/><path d="M12 5.8V7.5M12 16.7V18.2"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.7"/><path d="M5.5 12h.01M18.5 12h.01"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2 11h10l2-8H7"/><path d="M10 20h.01M17 20h.01"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V11l6 3.5V11l6 3.5V5h4v16H3z"/><path d="M7 18h2M12 18h2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.3"/><path d="M16.5 14.2c2.7 0 4.5 2 4.5 4.8"/></symbol>
+  <symbol id="i-phone-play" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.8"/><path d="M10.5 9l4 3-4 3V9z"/><path d="M11 19h2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3V9z"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-5.6-6-10a6 6 0 0 1 12 0c0 4.4-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></symbol>
+  <symbol id="i-robot" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="3.8" r="1"/><path d="M9 13h.01M15 13h.01M9.5 16.5h5M3 12v3M21 12v3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v11H2zM13 10h4l4 3v4h-8"/><circle cx="6.5" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 18L2 7l5.5 4L12 4l4.5 7L22 7l-1 11H3z"/><path d="M3 21h18"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7L4 20.5l1.5-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 3c3 2 5 5.5 5 9l-2.5 2.5h-5L7 12c0-3.5 2-7 5-9z"/><circle cx="12" cy="10" r="1.6"/><path d="M7 14l-3 1 1-4M17 14l3 1-1-4M10.5 17.5L12 21l1.5-3.5"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5M22 9v5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3z"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 8V6a2 2 0 0 1 2-2h12v4"/><rect x="3" y="8" width="18" height="12" rx="2"/><circle cx="16.5" cy="14" r="1.1"/></symbol>
+</svg>
+
+<div class="batch-note" role="note" aria-label="بیچ ۲، صرف ۳ نشستیں باقی ہیں، ۱۰ دسمبر سے شروع"><div class="marquee" aria-hidden="true"><div class="m-group"><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span></div><div class="m-group"><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span><span class="m-item"><span>🔥</span><span>بیچ ۲</span><span class="seats">صرف ۳ نشستیں باقی ہیں</span><span class="m-date">۱۰ دسمبر سے شروع</span><span>🔥</span></span></div></div></div>
+
+<header class="top"><div class="wrap">
+  <div class="brand"><span class="brand-mark"><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg></span><span>پختونز آف فیوچر</span></div>
+  <a href="#payment" class="btn btn-main btn-sm">ابھی داخلہ لیں</a>
+</div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="tag"><svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg>انٹرپرینیورز کے لیے</div>
+    <h1>نوکر نہیں، <span>مالک بنیں</span></h1>
+    <p class="sub">اپنے گھر سے ڈالر کمائیں۔ نہ ویزا، نہ ایجنٹ — بس موبائل اور آپ کا فیصلہ۔</p>
+    <div class="hero-cta">
+      <a href="#payment" class="btn btn-main btn-lg"><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg>ابھی داخلہ لیں</a>
+      <a href="#earn" class="btn btn-line btn-lg">کمائی کے راستے</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <svg viewBox="0 0 520 470" role="img" aria-label="موبائل پر ڈالر کی آمدنی کی اطلاعات، بڑھتا ہوا چارٹ اور سونے کے سکے">
+        <defs>
+          <radialGradient id="hGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFC93C" stop-opacity=".55"/><stop offset="1" stop-color="#5FE3A1" stop-opacity="0"/></radialGradient>
+          <linearGradient id="hGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset=".5" stop-color="#F2B632"/><stop offset="1" stop-color="#C98A0A"/></linearGradient>
+          <linearGradient id="hBill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5FE3A1"/><stop offset="1" stop-color="#0C8A5A"/></linearGradient>
+          <linearGradient id="hBar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#12B67A"/><stop offset="1" stop-color="#5FE3A1"/></linearGradient>
+          <g id="hCoin">
+            <circle cx="50" cy="50" r="46" fill="url(#hGold)"/>
+            <circle cx="50" cy="50" r="46" fill="none" stroke="#FFF3C4" stroke-opacity=".6" stroke-width="2"/>
+            <circle cx="50" cy="50" r="35" fill="none" stroke="#9A5F00" stroke-opacity=".5" stroke-width="3"/>
+            <g transform="translate(50 50) scale(2.9) translate(-12 -12)" fill="none" stroke="#6B4000" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15.2 9.3C14.8 8.2 13.6 7.5 12 7.5C10.2 7.5 8.9 8.4 8.9 9.8C8.9 12.9 15.1 11.3 15.1 14.4C15.1 15.8 13.8 16.7 12 16.7C10.4 16.7 9.1 16 8.8 14.7"/>
+              <path d="M12 5.8V7.5M12 16.7V18.2"/>
+            </g>
+          </g>
+          <path id="hStar" d="M0 -10L2.5 -2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5 -2.5Z" fill="#FF5A1F"/>
+        </defs>
+
+        <circle cx="260" cy="235" r="232" fill="url(#hGlow)"/>
+
+        <!-- phone -->
+        <rect x="165" y="38" width="190" height="376" rx="32" fill="#0E1330" stroke="#5FE3A1" stroke-opacity=".55" stroke-width="3"/>
+        <rect x="177" y="52" width="166" height="348" rx="22" fill="#1A2158"/>
+        <rect x="236" y="58" width="48" height="8" rx="4" fill="#2B3478"/>
+        <use href="#hCoin" transform="translate(191 80) scale(.34)"/>
+        <rect x="232" y="88" width="74" height="8" rx="4" fill="#5FE3A1"/>
+        <rect x="232" y="103" width="46" height="6" rx="3" fill="#A8C9B7" opacity=".5"/>
+        <rect x="191" y="128" width="138" height="96" rx="16" fill="#222A6B" stroke="#3F4AA0"/>
+        <rect x="203" y="140" width="40" height="7" rx="3.5" fill="#A8C9B7" opacity=".5"/>
+        <rect x="203" y="152" width="56" height="10" rx="5" fill="#FFD87A" opacity=".9"/>
+        <rect x="203" y="192" width="16" height="18" rx="3" fill="url(#hBar)"/>
+        <rect x="227" y="180" width="16" height="30" rx="3" fill="url(#hBar)"/>
+        <rect x="251" y="184" width="16" height="26" rx="3" fill="url(#hBar)"/>
+        <rect x="275" y="164" width="16" height="46" rx="3" fill="url(#hBar)"/>
+        <rect x="299" y="146" width="16" height="64" rx="3" fill="url(#hGold)"/>
+        <polyline points="211,186 235,174 259,178 283,158 307,138" fill="none" stroke="#FFE9A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="307" cy="138" r="5" fill="#F2B632" stroke="#0E1330" stroke-width="2"/>
+
+        <g>
+          <rect x="191" y="240" width="138" height="34" rx="12" fill="#222A6B"/>
+          <circle cx="209" cy="257" r="9" fill="url(#hGold)"/>
+          <rect x="224" y="248" width="56" height="6" rx="3" fill="#D6EBE0" opacity=".75"/>
+          <rect x="224" y="259" width="34" height="5" rx="2.5" fill="#A8C9B7" opacity=".45"/>
+          <rect x="288" y="249" width="34" height="16" rx="8" fill="#5FE3A1"/>
+          <path d="M301 257h8M305 253v8" stroke="#0E1330" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g>
+          <rect x="191" y="280" width="138" height="34" rx="12" fill="#222A6B"/>
+          <circle cx="209" cy="297" r="9" fill="url(#hGold)"/>
+          <rect x="224" y="288" width="56" height="6" rx="3" fill="#D6EBE0" opacity=".75"/>
+          <rect x="224" y="299" width="34" height="5" rx="2.5" fill="#A8C9B7" opacity=".45"/>
+          <rect x="288" y="289" width="34" height="16" rx="8" fill="#5FE3A1"/>
+          <path d="M301 297h8M305 293v8" stroke="#0E1330" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g>
+          <rect x="191" y="320" width="138" height="34" rx="12" fill="#222A6B"/>
+          <circle cx="209" cy="337" r="9" fill="url(#hGold)"/>
+          <rect x="224" y="328" width="56" height="6" rx="3" fill="#D6EBE0" opacity=".75"/>
+          <rect x="224" y="339" width="34" height="5" rx="2.5" fill="#A8C9B7" opacity=".45"/>
+          <rect x="288" y="329" width="34" height="16" rx="8" fill="#5FE3A1"/>
+          <path d="M301 337h8M305 333v8" stroke="#0E1330" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <rect x="240" y="388" width="40" height="4" rx="2" fill="#3F4AA0"/>
+
+        <!-- stars -->
+        <use href="#hStar" transform="translate(150 230) scale(.8)"/>
+        <use href="#hStar" transform="translate(472 160) scale(.6)"/>
+        <use href="#hStar" transform="translate(58 262) scale(.55)"/>
+        <use href="#hStar" transform="translate(330 22) scale(.7)"/>
+
+        <!-- coins -->
+        <g class="fl"><g transform="translate(30 70)"><use href="#hCoin"/></g></g>
+        <g class="fl fl-b"><g transform="translate(372 30) scale(.78)"><use href="#hCoin"/></g></g>
+        <g class="fl fl-c"><g transform="translate(398 196) scale(.5)"><use href="#hCoin"/></g></g>
+
+        <!-- banknote -->
+        <g class="fl fl-b">
+          <g transform="translate(330 318) rotate(-12)">
+            <rect width="150" height="82" rx="10" fill="url(#hBill)"/>
+            <rect x="8" y="8" width="134" height="66" rx="6" fill="none" stroke="#D8FFEB" stroke-opacity=".6" stroke-width="2"/>
+            <circle cx="75" cy="41" r="22" fill="#0A7A4F" fill-opacity=".5" stroke="#D8FFEB" stroke-opacity=".7" stroke-width="2"/>
+            <g transform="translate(75 41) scale(1.5) translate(-12 -12)" fill="none" stroke="#EFFFF7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15.2 9.3C14.8 8.2 13.6 7.5 12 7.5C10.2 7.5 8.9 8.4 8.9 9.8C8.9 12.9 15.1 11.3 15.1 14.4C15.1 15.8 13.8 16.7 12 16.7C10.4 16.7 9.1 16 8.8 14.7"/>
+              <path d="M12 5.8V7.5M12 16.7V18.2"/>
+            </g>
+            <circle cx="22" cy="22" r="3" fill="#D8FFEB" fill-opacity=".7"/>
+            <circle cx="128" cy="60" r="3" fill="#D8FFEB" fill-opacity=".7"/>
+          </g>
+        </g>
+
+        <!-- coin stack -->
+        <g transform="translate(95 395)">
+          <rect x="-46" y="24" width="92" height="14" fill="#C98300"/><ellipse cx="0" cy="38" rx="46" ry="14" fill="#C98300"/><ellipse cx="0" cy="24" rx="46" ry="14" fill="url(#hGold)" stroke="#9A5F00" stroke-opacity=".5"/>
+          <rect x="-46" y="10" width="92" height="14" fill="#C98300"/><ellipse cx="0" cy="24" rx="46" ry="14" fill="#C98300"/><ellipse cx="0" cy="10" rx="46" ry="14" fill="url(#hGold)" stroke="#9A5F00" stroke-opacity=".5"/>
+          <rect x="-46" y="-4" width="92" height="14" fill="#C98300"/><ellipse cx="0" cy="10" rx="46" ry="14" fill="#C98300"/><ellipse cx="0" cy="-4" rx="46" ry="14" fill="url(#hGold)" stroke="#9A5F00" stroke-opacity=".5"/>
+          <rect x="-46" y="-18" width="92" height="14" fill="#C98300"/><ellipse cx="0" cy="-4" rx="46" ry="14" fill="#C98300"/><ellipse cx="0" cy="-18" rx="46" ry="14" fill="url(#hGold)" stroke="#9A5F00" stroke-opacity=".5"/>
+        </g>
+      </svg>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap"><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>شاپیفائی</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg>ایمازون</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg>ای بے</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-factory"/></svg>علی بابا</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg>فیس بک</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-phone-play"/></svg>ٹک ٹاک</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>یوٹیوب</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>انسٹاگرام</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>پنٹرسٹ</span><span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-robot"/></svg>AI</span></div></div>
+
+<section><div class="wrap">
+  <h2>ملازم کی نہیں، <em>مالک کی سوچ</em></h2>
+  <div class="biz-grid"><div class="biz"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg></div><h3>اپنا برانڈ</h3></div><div class="biz"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></div><h3>بغیر اسٹاک آغاز</h3></div><div class="biz"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></div><h3>آمدنی کے کئی ذرائع</h3></div><div class="biz"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></div><h3>عالمی مارکیٹ</h3></div></div>
+</div></section>
+
+<section id="earn" style="padding-top:0"><div class="wrap">
+  <h2>فیس بک، ٹک ٹاک، یوٹیوب سے <em>ڈالر</em></h2>
+  <div class="plat-grid">
+      <article class="plat">
+        <div class="plat-head"><div class="plat-icon"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg></div><h3>فیس بک</h3></div>
+        <div class="row auto"><span class="row-ic"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg></span><div><b>آٹومیشن</b><span>AI سے پوسٹس اور ریلز، شیڈولنگ</span></div></div>
+        <div class="row money"><span class="row-ic"><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg></span><div><b>کمائی</b><span>مونیٹائزیشن، مارکیٹ پلیس، افیلی ایٹ</span></div></div>
+      </article>
+      <article class="plat">
+        <div class="plat-head"><div class="plat-icon"><svg class="ic" aria-hidden="true"><use href="#i-phone-play"/></svg></div><h3>ٹک ٹاک</h3></div>
+        <div class="row auto"><span class="row-ic"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg></span><div><b>آٹومیشن</b><span>AI اسکرپٹس، روزانہ ویڈیوز</span></div></div>
+        <div class="row money"><span class="row-ic"><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg></span><div><b>کمائی</b><span>ٹک ٹاک شاپ، کمیشن، برانڈ ڈیلز</span></div></div>
+      </article>
+      <article class="plat">
+        <div class="plat-head"><div class="plat-icon"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></div><h3>یوٹیوب</h3></div>
+        <div class="row auto"><span class="row-ic"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg></span><div><b>آٹومیشن</b><span>فیس لیس چینل: اسکرپٹ سے اپلوڈ تک</span></div></div>
+        <div class="row money"><span class="row-ic"><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg></span><div><b>کمائی</b><span>پارٹنر پروگرام، افیلی ایٹ، اسپانسرشپ</span></div></div>
+      </article>
+  </div>
+</div></section>
+
+<section class="skills"><div class="wrap">
+  <h2>سولہ مہارتیں، <em>ایک کورس</em></h2>
+  <div class="sk-grid">
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></div><h3>شاپیفائی اسٹورز</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></div><h3>ایمازون اور ای بے</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-factory"/></svg></div><h3>علی بابا سورسنگ</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg></div><h3>فیس بک مارکیٹ پلیس</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg></div><h3>ٹک ٹاک شاپ</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></div><h3>انسٹاگرام گروتھ</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-robot"/></svg></div><h3>AI اور کلاڈ ایجنٹ</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></div><h3>انگریزی اور چینی زبان</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></div><h3>Impact اور PartnerStack</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></div><h3>ایمازون افیلی ایٹ</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></div><h3>پنٹرسٹ مارکیٹنگ</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-cash"/></svg></div><h3>ایمازون انفلوئنسرز</h3></div>
+      <div class="sk"><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></div><h3>ڈراپ شپنگ</h3></div>
+      <div class="sk new"><span class="badge-new">نیا</span><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg></div><h3>فیس بک آٹومیشن اور کمائی</h3></div>
+      <div class="sk new"><span class="badge-new">نیا</span><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-phone-play"/></svg></div><h3>ٹک ٹاک آٹومیشن اور کمائی</h3></div>
+      <div class="sk new"><span class="badge-new">نیا</span><div class="sk-ic"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></div><h3>یوٹیوب آٹومیشن اور کمائی</h3></div>
+  </div>
+</div></section>
+
+<div class="quote"><div class="wrap">
+  <div class="qm" aria-hidden="true">"</div>
+  <p>پوری دنیا کو فروخت کریں — کسی ایک جگہ محدود چھوٹی دکان بنانے کے بجائے۔</p>
+</div></div>
+
+<section class="mentor" id="mentorship"><div class="wrap">
+  <h2>ون آن ون: ایمازون FBA برانڈ</h2>
+  <div class="mentor-card">
+    <div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg></div>
+    <div class="mentor-note">محدود نشستیں</div>
+    <div><div class="mentor-price"><bdi class="num">$200</bdi><span>ابتدائی سیشن</span></div></div>
+    <ul>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>تین مہینوں کے بعد کوئی فیس نہیں — صرف ایکویٹی</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>PPC، مارکیٹنگ اور گروتھ میں خود سنبھالوں گا</span></li>
+    </ul>
+    <a href="#payment" class="btn btn-main btn-lg">رابطہ کریں</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>کوئی چھپا خرچ <em>نہیں</em></h2>
+  <div class="inc-grid"><ul><li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>شاپیفائی سبسکرپشن شامل</li><li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>تیار لینڈنگ پیج</li><li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>ہر پلیٹ فارم کے ویڈیو لیکچرز</li><li class="hl"><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>فیس بک، ٹک ٹاک، یوٹیوب آٹومیشن اور کمائی</li><li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>AI اور کلاڈ ایجنٹ کی تربیت</li><li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>لائف ٹائم رسائی اور اپڈیٹس</li></ul></div>
+  <div class="access"><svg class="ic" aria-hidden="true"><use href="#i-rocket"/></svg><span>ادائیگی کے بعد ویب سائٹ اور <strong>"Pashtoon's Of Future"</strong> ایپ دونوں پر رسائی</span></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>رجسٹریشن کے بعد <em>کیا ملے گا</em></h2>
+  <div class="ben-grid"><div class="ben"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></div><h3>پرائیویٹ کمیونٹی</h3><p>صرف رجسٹرڈ طلبہ کے لیے</p></div><div class="ben"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></div><h3>براہ راست بات چیت</h3><p>مجھ سے اور ساتھی طلبہ سے</p></div><div class="ben"><div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-rocket"/></svg></div><h3>مسلسل سپورٹ</h3><p>آپ کو اٹکنے نہیں دیتے</p></div></div>
+</div></section>
+
+<section class="help" style="padding-top:0"><div class="wrap">
+  <div class="help-box">
+    <div class="biz-ic"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></div>
+    <h3>فیس نہیں؟ اسکالرشپ حاصل کریں۔</h3>
+    <a href="mailto:jawadali_572@yahoo.com?subject=Scholarship%20Request" class="btn btn-main btn-sm">مجھ سے رابطہ کریں</a>
+    <div class="help-mail"><a href="mailto:jawadali_572@yahoo.com" dir="ltr">jawadali_572@yahoo.com</a></div>
+  </div>
+</div></section>
+
+<section class="payment" id="payment"><div class="wrap">
+  <h2>اسکین کر کے <em>ادائیگی</em> کریں</h2>
+  <div class="pay-card">
+    <div class="seat-line">🔥 بیچ ۲ — صرف ۳ نشستیں باقی ہیں</div>
+    <div class="plans">
+      <div class="plan"><div class="plan-name">دو قسطیں</div><div class="plan-price"><bdi class="num">$25</bdi> × 2</div><div class="plan-note">دو ماہ، ہر ماہ <bdi>$25</bdi></div></div>
+      <div class="plan lifetime"><div class="plan-name">لائف ٹائم</div><div class="plan-price"><bdi class="num">$50</bdi></div><div class="plan-note">ایک ہی ادائیگی</div></div>
+    </div>
+    <img src="qr-payment.jpg" alt="ادائیگی کے لیے QR کوڈ اسکین کریں">
+    <div class="pay-steps">
+      <h4>ادائیگی کیسے کریں</h4>
+      <ol>
+        <li>بینکنگ ایپ میں <strong>Scan QR</strong> منتخب کریں۔</li>
+        <li>اوپر دیا گیا کوڈ اسکین کریں۔</li>
+        <li>پلان کی رقم — <strong>$25</strong> یا <strong>$50</strong> (یا برابر PKR/SAR) — بھیجیں۔</li>
+        <li>تصدیق کا اسکرین شاٹ لیں۔</li>
+      </ol>
+    </div>
+    <div class="pay-divider"><span>یا</span></div>
+    <div class="ep-alt-label">بینک اکاؤنٹ نہیں؟ ایزی پیسہ کریں</div>
+    <div class="ep-box">
+      <div class="ep-label">ایزی پیسہ نمبر</div>
+      <div class="ep-number" dir="ltr">0316 5751290</div>
+      <div class="ep-label">اکاؤنٹ کا نام</div>
+      <div class="ep-name">Usman Tariq</div>
+    </div>
+    <div class="pay-confirm">ادائیگی کے بعد (قسطوں میں ہر قسط کے بعد) اسکرین شاٹ اور ای میل واٹس ایپ یا انسٹاگرام پر بھیجیں۔</div>
+    <a href="batch1-register.html" class="btn btn-main btn-lg" style="display:flex;margin-top:14px">ادائیگی مکمل؟ رجسٹریشن کریں ◀</a>
+  </div>
+</div></section>
+
+<footer>
+  <div>پختونز آف فیوچر — تعلیم · جدت · ترقی</div>
+  <div style="margin-top:4px"><a href="privacy-policy.html">پرائیویسی پالیسی</a></div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <div class="s-price">🔥 بیچ ۲ · صرف ۳ سیٹیں</div>
+  <a href="#payment" class="btn btn-main btn-sm">ابھی داخلہ لیں</a>
+</div>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+  }
+  (function () {
+    var bar = document.getElementById("stickyCta"), pay = document.getElementById("payment");
+    if (bar && pay && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (e) { bar.classList.toggle("hide", e[0].isIntersecting); }, { threshold: 0.05 }).observe(pay);
+    }
+  })();
+</script>
+</body>
+</html>
